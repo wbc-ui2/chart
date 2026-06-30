@@ -1,0 +1,30 @@
+{
+  "name": "@wbc-ui2/chart",
+  "version": "1.0.0-r01",
+  "main": "dist/chart2.umd.js",
+  "module": "dist/chart2.es.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "logo/"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "tag": "next"
+  },
+  "peerDependencies": {
+    "echarts": "^5.5.0",
+    "vue": "^2.7.16",
+    "vue-echarts": "^6.0.0",
+    "@wbc-ui2/core": "1.0.0-r01"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wbc-ui2/chart.git"
+  },
+  "homepage": "https://github.com/wbc-ui2/chart#readme",
+  "bugs": {
+    "url": "https://github.com/wbc-ui2/chart/issues"
+  }
+}

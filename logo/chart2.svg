@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" width="400" height="140">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#EF6C00"/>
+      <stop offset="100%" style="stop-color:#FFB74D"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#E65100"/>
+      <stop offset="100%" style="stop-color:#EF6C00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- WBC hex icon -->
+  <polygon points="70,20 120,45 120,95 70,120 20,95 20,45" fill="url(#g)" stroke="#E65100" stroke-width="2"/>
+  <text x="70" y="82" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="32" fill="white">WBC</text>
+
+  <!-- subtag -->
+  <rect x="50" y="88" width="40" height="14" rx="3" fill="#E65100" opacity="0.85"/>
+  <text x="70" y="99" text-anchor="middle" font-family="monospace" font-size="8" fill="white">CHART</text>
+
+  <!-- Type label -->
+  <text x="150" y="50" font-family="Arial, sans-serif" font-weight="900" font-size="36" fill="url(#g2)">@wbc-ui2</text>
+  <text x="150" y="72" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#E65100">/ chart2</text>
+
+  <!-- Tagline -->
+  <text x="150" y="100" font-family="Arial, sans-serif" font-size="13" fill="#546E7A">ECharts · Vue 2 · JSON → Charts</text>
+
+  <!-- Decorative dots -->
+  <circle cx="155" cy="112" r="2.5" fill="#EF6C00" opacity="0.5"/>
+  <circle cx="165" cy="112" r="2.5" fill="#FFB74D" opacity="0.5"/>
+  <circle cx="175" cy="112" r="2.5" fill="#FFCC80" opacity="0.5"/>
+</svg>
