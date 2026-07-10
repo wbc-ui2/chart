@@ -1,6 +1,6 @@
 {
   "name": "@wbc-ui2/chart",
-  "version": "1.0.0-r01",
+  "version": "1.0.0-r02",
   "main": "dist/chart2.umd.js",
   "module": "dist/chart2.es.js",
   "files": [
@@ -17,7 +17,7 @@
     "echarts": "^5.5.0",
     "vue": "^2.7.16",
     "vue-echarts": "^6.0.0",
-    "@wbc-ui2/core": "1.0.0-r01"
+    "@wbc-ui2/core": "1.0.0-r02"
   },
   "repository": {
     "type": "git",
